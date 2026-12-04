@@ -4,6 +4,8 @@
 
 **在线阅读：<https://aqssxlzc.github.io/manusmriti/>**
 
+**下载 EPUB**：<https://github.com/aqssxlzc/manusmriti/releases/latest>（当前发行版 `v.1.0.0-20261205`）
+
 ## 内容
 
 | 章 | 题名 | 编号 |
